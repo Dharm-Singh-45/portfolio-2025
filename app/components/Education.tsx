@@ -2,21 +2,15 @@ export default function Education() {
   const education = [
     {
       degree: 'Master of Business Administration (MBA)',
-      field: 'Finance and HR',
+      field: 'HR Management & Finance',
       institution: 'Jai Narain Vyas University, Jodhpur',
       year: '2022',
     },
     {
-      degree: 'Bachelor of Technology (B.Tech)',
+      degree: 'Bachelor of Engineering (B.E.)',
       field: 'Electronics and Communication Engineering',
       institution: 'Jodhpur Institute Of Engineering And Technology, Jodhpur',
       year: '2019',
-    },
-    {
-      degree: 'Class 12',
-      field: 'PCM (Physics, Chemistry, Mathematics)',
-      institution: '',
-      year: '2013',
     },
   ];
 

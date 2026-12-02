@@ -176,26 +176,26 @@ export default function Projects() {
             </p>
 
             <p className="text-gray-300 text-base md:text-lg leading-relaxed mb-8 max-w-5xl">
-              Architected and engineered an end-to-end distributed test series ecosystem serving <strong>9,000+ real student test-takers</strong> with <strong>top Google search rankings</strong>. Comprising 7 microservices and frontend platforms, it features real-time NTA/TCS iON style CBT exam attempt simulator, instant score & percentile evaluation, async Bull Queue notification delivery, bilingual SME content authoring studio, affiliate campaign & promoter commission tracking, and Razorpay subscription billing.
+              Architected and engineered an end-to-end distributed test series ecosystem serving <strong>15,800+ registered users</strong>. Comprising 7 microservices and frontend platforms, it features a timed CBT exam engine, automated evaluation, performance analytics, secure subscriptions, and Razorpay payment verification.
             </p>
 
             {/* Quick Metrics Bar */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8 bg-slate-900/70 p-4 sm:p-6 rounded-2xl border border-white/10">
               <div className="text-center border-r border-white/10 last:border-0">
-                <div className="text-2xl sm:text-3xl font-extrabold text-blue-400">9,000+</div>
-                <div className="text-xs sm:text-sm text-gray-300 mt-1 font-medium">Real Student Test-Takers</div>
+                <div className="text-2xl sm:text-3xl font-extrabold text-blue-400">15,800+</div>
+                <div className="text-xs sm:text-sm text-gray-300 mt-1 font-medium">Registered Users</div>
               </div>
               <div className="text-center md:border-r border-white/10 last:border-0">
-                <div className="text-2xl sm:text-3xl font-extrabold text-emerald-400">Top Ranked</div>
-                <div className="text-xs sm:text-sm text-gray-300 mt-1 font-medium">On Google Search (SEO)</div>
+                <div className="text-2xl sm:text-3xl font-extrabold text-emerald-400">59K</div>
+                <div className="text-xs sm:text-sm text-gray-300 mt-1 font-medium">Organic Google Clicks</div>
               </div>
               <div className="text-center border-r border-white/10 last:border-0">
                 <div className="text-2xl sm:text-3xl font-extrabold text-amber-400">7</div>
                 <div className="text-xs sm:text-sm text-gray-300 mt-1 font-medium">Microservices & Apps</div>
               </div>
               <div className="text-center">
-                <div className="text-2xl sm:text-3xl font-extrabold text-purple-400">0 ms</div>
-                <div className="text-xs sm:text-sm text-gray-300 mt-1 font-medium">Async Bull Queue Latency</div>
+                <div className="text-2xl sm:text-3xl font-extrabold text-purple-400">609K</div>
+                <div className="text-xs sm:text-sm text-gray-300 mt-1 font-medium">Search Impressions</div>
               </div>
             </div>
 
@@ -425,12 +425,12 @@ export default function Projects() {
                 <div className="space-y-6">
                   <div className="grid grid-cols-1 sm:grid-cols-4 gap-4">
                     <div className="bg-blue-950/40 p-5 rounded-xl border border-blue-500/30 text-center">
-                      <div className="text-3xl font-extrabold text-blue-400">9,000+</div>
-                      <div className="text-xs text-gray-300 mt-1 font-medium">Real Student Users</div>
+                      <div className="text-3xl font-extrabold text-blue-400">15,800+</div>
+                      <div className="text-xs text-gray-300 mt-1 font-medium">Registered Users</div>
                     </div>
                     <div className="bg-emerald-950/40 p-5 rounded-xl border border-emerald-500/30 text-center">
-                      <div className="text-3xl font-extrabold text-emerald-400">#1 Ranked</div>
-                      <div className="text-xs text-gray-300 mt-1 font-medium">Google Search SEO</div>
+                      <div className="text-3xl font-extrabold text-emerald-400">59K</div>
+                      <div className="text-xs text-gray-300 mt-1 font-medium">Organic Google Clicks</div>
                     </div>
                     <div className="bg-indigo-950/40 p-5 rounded-xl border border-indigo-500/30 text-center">
                       <div className="text-3xl font-extrabold text-indigo-400">Bull Queue</div>
@@ -446,11 +446,11 @@ export default function Projects() {
                     <h4 className="text-base font-bold text-white mb-2">Key Production & Engineering Accomplishments:</h4>
                     <div className="flex items-start gap-2">
                       <span className="text-blue-400">▸</span>
-                      <span><strong>9,000+ Active Student Test-Takers:</strong> Scaled distributed platform to handle thousands of real students taking live competitive exam test series with zero downtime.</span>
+                      <span><strong>15,800+ Registered Users:</strong> Acquired within seven months through product development and technical SEO.</span>
                     </div>
                     <div className="flex items-start gap-2">
                       <span className="text-emerald-400">▸</span>
-                      <span><strong>Google Organic Search SEO Leadership:</strong> Optimized Next.js server-rendering, dynamic sitemaps, and exam keyword taxonomy achieving top organic rank placement on Google search.</span>
+                      <span><strong>Google Organic Search Growth:</strong> Achieved 59K organic clicks and 609K search impressions over three months, including 30.5K clicks in a 28-day period.</span>
                     </div>
                     <div className="flex items-start gap-2">
                       <span className="text-blue-400">▸</span>
