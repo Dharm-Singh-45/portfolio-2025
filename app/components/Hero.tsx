@@ -19,10 +19,10 @@ export default function Hero() {
             </div>
           </div>
           <h1 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 animate-fade-in">
-            Hi, I'm <span className="text-blue-600">Dharm Singh</span>
+            Hi, I&apos;m <span className="text-blue-600">Dharm Singh</span>
           </h1>
           <p className="text-2xl md:text-3xl text-gray-700 mb-4 animate-fade-in-delay">
-            Full Stack Developer
+            Full Stack Engineer
           </p>
           <div className="mb-4 animate-fade-in-delay-2 flex flex-wrap justify-center gap-3">
             <span className="inline-block px-4 py-2 bg-green-100 text-green-700 rounded-full text-sm md:text-base font-semibold border-2 border-green-300">
@@ -34,7 +34,7 @@ export default function Hero() {
               rel="noopener noreferrer"
               className="inline-block px-4 py-2 bg-blue-100 hover:bg-blue-200 text-blue-800 rounded-full text-sm md:text-base font-semibold border-2 border-blue-300 transition-colors"
             >
-              ⚡ Founder @ RajasthanTestSeries.com (9,000+ Users) ↗
+              ⚡ Founder @ RajasthanTestSeries.com (15,800+ Users) ↗
             </a>
           </div>
           <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto mb-8 animate-fade-in-delay-2">
@@ -52,7 +52,7 @@ export default function Hero() {
               View My Work
             </button>
             <a
-              href="/Dharm_FullStack_Resume_25-aug-2026.pdf"
+              href="/Dharm-FullStack-Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-700 transition-colors shadow-lg hover:shadow-xl text-center flex items-center justify-center gap-2"

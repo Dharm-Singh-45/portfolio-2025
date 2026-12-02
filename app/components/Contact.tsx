@@ -181,7 +181,7 @@ export default function Contact() {
           </h2>
           <div className="w-24 h-1 bg-blue-600 mx-auto mb-4"></div>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            I'm always open to discussing new projects, creative ideas, or
+            I&apos;m always open to discussing new projects, creative ideas, or
             opportunities to be part of your visions. <span className="font-semibold text-blue-600">Available for freelance work!</span>
           </p>
         </div>
@@ -315,7 +315,7 @@ export default function Contact() {
               </button>
               {submitStatus === 'success' && (
                 <div className="mt-4 p-4 bg-green-50 border border-green-200 rounded-lg text-green-700 text-center">
-                  ✓ Message sent successfully! I'll get back to you soon at dharmsingh0602@gmail.com
+                  ✓ Message sent successfully! I&apos;ll get back to you soon at dharmsingh0602@gmail.com
                 </div>
               )}
               {submitStatus === 'error' && (
@@ -347,8 +347,8 @@ export default function Contact() {
                 </a>
               ))}
               <a
-                href="/Dharm_FullStack_Resume_25-aug-2026.pdf"
-                download="Dharm_Singh_Resume.pdf"
+                href="/Dharm-FullStack-Resume.pdf"
+                download="Dharm-FullStack-Resume.pdf"
                 className="flex flex-col items-center justify-center p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow group"
               >
                 <span className="text-3xl mb-2">📄</span>
@@ -359,11 +359,11 @@ export default function Contact() {
             </div>
             <div className="bg-gradient-to-br from-blue-100 to-purple-100 rounded-xl p-6 text-center max-w-3xl mx-auto">
               <h4 className="text-xl font-bold text-gray-900 mb-4">
-                Let's work together!
+                Let&apos;s work together!
               </h4>
               <p className="text-gray-700 leading-relaxed mb-3">
                 Whether you have a project in mind or just want to chat about
-                technology, feel free to reach out. I'm always excited to
+                technology, feel free to reach out. I&apos;m always excited to
                 connect with fellow developers and potential collaborators.
               </p>
               <p className="text-gray-700 font-semibold text-lg">
